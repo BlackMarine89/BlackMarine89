@@ -3,7 +3,7 @@
 **Finance and property executive, MBA. I also build open-source tools for AI agents.**
 Sukabumi, West Java, Indonesia
 
-I spent ten years leading property development and construction companies, after starting out in Islamic banking and teaching accounting. That background shapes how I build with AI: the model can suggest, but code enforces the limits, and results get tested before anyone trusts them.
+I spent ten years leading property development and construction companies, after starting out in Islamic banking, and taught accounting along the way. That background shapes how I build with AI: the model can suggest, but code enforces the limits, and results get tested before anyone trusts them.
 
 ## Projects
 
