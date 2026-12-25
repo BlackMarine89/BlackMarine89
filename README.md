@@ -1,6 +1,6 @@
 # Mohammad Iqbal Natadikusumah
 
-**Finance and property executive, MBA. I also build open-source tools for AI agents.**
+**Finance and property executive, M.Si. I also build open-source tools for AI agents.**
 Sukabumi, West Java, Indonesia
 
 I spent ten years leading property development and construction companies, after starting out in Islamic banking, and taught accounting along the way. That background shapes how I build with AI: the model can suggest, but code enforces the limits, and results get tested before anyone trusts them.
@@ -18,7 +18,7 @@ I spent ten years leading property development and construction companies, after
 - **Property and construction:** President of Kunara Land Group (2015–2025), covering land acquisition, budgeting, and housing projects from concept to completion
 - **Islamic banking:** BNI Syariah (2012–2015), covering corporate funds, cash management, and financial and tax reporting
 - **Teaching:** lecturer in financial accounting, managerial accounting, and auditing at STIE Gotong Royong (2015–2016)
-- **Education:** MBA, Universitas Muhammadiyah Sukabumi (GPA 3.83)
+- **Education:** Master of Science (M.Si.) in Administrative Sciences, Business Policy, Universitas Muhammadiyah Sukabumi (GPA 3.83)
 
 ## Tentang saya
 
